@@ -1,0 +1,14 @@
+[package]
+name = "RetroClock-95"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+# Desenho da interface
+# Interface design
+eframe = "0.31"
+
+# leitura da hora e data do relógio do computador
+# reading the time and data from the computer clock
+chrono = "0.4"
